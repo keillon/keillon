@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="480" height="230" viewBox="0 0 480 230">
+    <rect width="100%" height="100%" rx="12" fill="#0D1117"/>
+    <text x="25" y="38" fill="#E61E2A" font-size="19"
+    font-family="Arial" font-weight="bold">Most Used Languages</text>
+    <text x="25" y="75" fill="#E6EDF3"
+    font-size="12" font-family="Arial">TypeScript</text>
+    <rect x="150" y="64" width="220" height="9"
+    rx="4" fill="#30363D"/>
+    <rect x="150" y="64" width="133.06446156737454"
+    height="9" rx="4" fill="#E34C26"/>
+    <text x="430" y="75" fill="#8B949E"
+    font-size="11" text-anchor="end"
+    font-family="Arial">60.5%</text>
+    <text x="25" y="94" fill="#E6EDF3"
+    font-size="12" font-family="Arial">HTML</text>
+    <rect x="150" y="83" width="220" height="9"
+    rx="4" fill="#30363D"/>
+    <rect x="150" y="83" width="38.02117396479358"
+    height="9" rx="4" fill="#3572A5"/>
+    <text x="430" y="94" fill="#8B949E"
+    font-size="11" text-anchor="end"
+    font-family="Arial">17.3%</text>
+    <text x="25" y="113" fill="#E6EDF3"
+    font-size="12" font-family="Arial">CSS</text>
+    <rect x="150" y="102" width="220" height="9"
+    rx="4" fill="#30363D"/>
+    <rect x="150" y="102" width="24.32024055628641"
+    height="9" rx="4" fill="#F1E05A"/>
+    <text x="430" y="113" fill="#8B949E"
+    font-size="11" text-anchor="end"
+    font-family="Arial">11.1%</text>
+    <text x="25" y="132" fill="#E6EDF3"
+    font-size="12" font-family="Arial">SCSS</text>
+    <rect x="150" y="121" width="220" height="9"
+    rx="4" fill="#30363D"/>
+    <rect x="150" y="121" width="10.505293491198398"
+    height="9" rx="4" fill="#563D7C"/>
+    <text x="430" y="132" fill="#8B949E"
+    font-size="11" text-anchor="end"
+    font-family="Arial">4.8%</text>
+    <text x="25" y="151" fill="#E6EDF3"
+    font-size="12" font-family="Arial">JavaScript</text>
+    <rect x="150" y="140" width="220" height="9"
+    rx="4" fill="#30363D"/>
+    <rect x="150" y="140" width="8.882290296310217"
+    height="9" rx="4" fill="#3178C6"/>
+    <text x="430" y="151" fill="#8B949E"
+    font-size="11" text-anchor="end"
+    font-family="Arial">4.0%</text>
+    <text x="25" y="170" fill="#E6EDF3"
+    font-size="12" font-family="Arial">Python</text>
+    <rect x="150" y="159" width="220" height="9"
+    rx="4" fill="#30363D"/>
+    <rect x="150" y="159" width="5.206540124036836"
+    height="9" rx="4" fill="#DA5B0B"/>
+    <text x="430" y="170" fill="#8B949E"
+    font-size="11" text-anchor="end"
+    font-family="Arial">2.4%</text></svg>

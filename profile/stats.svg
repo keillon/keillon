@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="480" height="190" viewBox="0 0 480 190">
+    <rect width="100%" height="100%" rx="12" fill="#0D1117"/>
+    <text x="25" y="38" fill="#E61E2A" font-size="19"
+    font-family="Arial" font-weight="bold">GitHub Statistics</text>
+    <text x="25" y="85" fill="#E6EDF3"
+    font-size="15" font-family="Arial">Public Repositories</text>
+    <text x="215" y="85" fill="#E61E2A"
+    text-anchor="end" font-size="16"
+    font-weight="bold" font-family="Arial">29</text>
+    <text x="250" y="85" fill="#E6EDF3"
+    font-size="15" font-family="Arial">Followers</text>
+    <text x="440" y="85" fill="#E61E2A"
+    text-anchor="end" font-size="16"
+    font-weight="bold" font-family="Arial">1</text>
+    <text x="25" y="127" fill="#E6EDF3"
+    font-size="15" font-family="Arial">Following</text>
+    <text x="215" y="127" fill="#E61E2A"
+    text-anchor="end" font-size="16"
+    font-weight="bold" font-family="Arial">3</text>
+    <text x="250" y="127" fill="#E6EDF3"
+    font-size="15" font-family="Arial">Total Stars</text>
+    <text x="440" y="127" fill="#E61E2A"
+    text-anchor="end" font-size="16"
+    font-weight="bold" font-family="Arial">6</text>
+    <text x="25" y="169" fill="#E6EDF3"
+    font-size="15" font-family="Arial">Total Forks</text>
+    <text x="215" y="169" fill="#E61E2A"
+    text-anchor="end" font-size="16"
+    font-weight="bold" font-family="Arial">0</text></svg>
