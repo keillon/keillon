@@ -1,98 +1,54 @@
 
-<!-- HEADER -->
+<!-- ================= HEADER ================= -->
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=E61E2A&height=180&section=header&text=Keillon%20Silva&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17"/>
 
-<!-- INTRO -->
+<!-- ================= INTRO ================= -->
+
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E61E2A&center=true&vCenter=true&width=800&lines=Full+Stack+Software+Engineer;Front-end+%26+Back-end+Developer;Building+scalable+web+applications;AI+%26+LLM+enthusiast;Always+learning+and+building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E61E2A&center=true&vCenter=true&width=850&lines=Full+Stack+Software+Engineer;Front-end+%26+Back-end+Developer;Building+scalable+web+applications;AI+%26+LLM+enthusiast;Always+learning+and+building)](https://git.io/typing-svg)
 
 <br/>
 
-**Software Engineer | Full Stack Developer**
+**Full Stack Software Engineer | Software Developer**
 
-Developing modern, scalable and secure applications, transforming ideas into real-world solutions.
+Building modern, scalable and secure applications, transforming ideas into real-world solutions.
 
 📍 Curitiba, Paraná – Brazil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keillon-silva-488547209/)
 [![Email](https://img.shields.io/badge/Email-Contact-E61E2A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keillon_sil@hotmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-keillon-181717?style=for-the-badge&logo=github)](https://github.com/keillon)
 
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 ## 👨‍💻 About Me
 
-```typescript
-const keillon = {
-  role: "Full Stack Software Engineer",
-  experience: "3+ years",
-  location: "Brazil 🇧🇷",
+I'm a Full Stack Software Engineer with approximately 3 years of experience developing web applications, APIs and digital solutions.
 
-  frontend: [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "HTML5",
-    "CSS3",
-    "SCSS",
-    "Tailwind CSS",
-    "Bootstrap"
-  ],
+I work across Front-end and Back-end development, focusing on software architecture, scalability, security and performance.
 
-  backend: [
-    "Node.js",
-    "NestJS",
-    "Python",
-    "REST APIs"
-  ],
+I also have experience in the cybersecurity industry, developing solutions and working with modern technologies.
 
-  databases: [
-    "PostgreSQL",
-    "MySQL",
-    "MongoDB",
-    "Redis"
-  ],
-
-  infrastructure: [
-    "Docker",
-    "Linux",
-    "Nginx"
-  ],
-
-  artificialIntelligence: [
-    "LLMs",
-    "Ollama",
-    "Local AI Models",
-    "AI Integration"
-  ],
-
-  interests: [
-    "Software Architecture",
-    "Cybersecurity",
-    "Artificial Intelligence",
-    "System Scalability",
-    "Real-time Applications"
-  ],
-
-  mindset: "Learn, build, improve and repeat."
-};
-```
-
-- 🚀 Full Stack development, from interface design to backend architecture.
-- 🔐 Experience developing solutions in the cybersecurity sector.
-- 🤖 Working with AI tools and LLMs to improve software development workflows.
-- 🧠 Exploring local AI models using Ollama.
-- ⚙️ Interested in scalable architectures, automation and system performance.
-- 💡 Always exploring new technologies and engineering practices.
+- 🚀 Full Stack development and software architecture.
+- 🔐 Experience in cybersecurity-related software development.
+- 🤖 Working with Artificial Intelligence and LLMs.
+- 🧠 Exploring local AI models with Ollama.
+- ⚙️ Docker, infrastructure and system integrations.
+- 💡 Constantly learning and exploring new technologies.
 
 ---
 
+<!-- ================= TECH STACK ================= -->
+
 ## 🛠️ Tech Stack
 
-### Front-end Development
+### 🎨 Front-end Development
 
 <div align="left">
 
@@ -100,7 +56,7 @@ const keillon = {
 
 </div>
 
-### Back-end Development
+### ⚙️ Back-end Development
 
 <div align="left">
 
@@ -108,7 +64,7 @@ const keillon = {
 
 </div>
 
-### Databases & Storage
+### 🗄️ Databases & Storage
 
 <div align="left">
 
@@ -116,7 +72,7 @@ const keillon = {
 
 </div>
 
-### DevOps & Infrastructure
+### ☁️ DevOps & Infrastructure
 
 <div align="left">
 
@@ -124,7 +80,7 @@ const keillon = {
 
 </div>
 
-### Development Tools & Design
+### 🧰 Tools & Design
 
 <div align="left">
 
@@ -134,7 +90,9 @@ const keillon = {
 
 ---
 
-## 🤖 Artificial Intelligence
+<!-- ================= ARTIFICIAL INTELLIGENCE ================= -->
+
+## 🤖 Artificial Intelligence & LLMs
 
 I'm interested in applying Artificial Intelligence to software engineering, automation and intelligent applications.
 
@@ -143,10 +101,13 @@ I'm interested in applying Artificial Intelligence to software engineering, auto
 | Ollama | Local AI model execution |
 | LLMs | Language models and AI integration |
 | AI-assisted Development | Coding, debugging and code review |
+| Local AI Models | Running and experimenting with open models |
 | AI Integration | Embedding AI into applications |
 | Automation | Intelligent development workflows |
 
 ---
+
+<!-- ================= ENGINEERING ================= -->
 
 ## 🏗️ Engineering & Architecture
 
@@ -159,34 +120,58 @@ I'm interested in applying Artificial Intelligence to software engineering, auto
 - Application Security
 - Scalable Web Applications
 - Real-time Communication Systems
+- Performance Optimization
 
 ---
+
+<!-- ================= GITHUB STATS ================= -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=keillon&show_icons=true&theme=transparent&hide_border=true&title_color=E61E2A&icon_color=E61E2A&include_all_commits=true"/>
+<a href="https://github.com/keillon">
+  <img height="180" src="./profile/stats.svg" alt="Keillon GitHub Statistics"/>
+</a>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keillon&layout=compact&theme=transparent&hide_border=true&title_color=E61E2A"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=keillon&theme=transparent&hide_border=true&ring=E61E2A&fire=E61E2A&currStreakLabel=E61E2A"/>
+<a href="https://github.com/keillon">
+  <img height="180" src="./profile/languages.svg" alt="Most Used Languages"/>
+</a>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+<!-- ================= CONTRIBUTIONS ================= -->
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=keillon&bg_color=00000000&color=E61E2A&line=E61E2A&point=FFFFFF&area=true&hide_border=true"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/github-snake.svg"/>
+  <img width="100%" src="./profile/github-snake.svg" alt="GitHub Contribution Snake"/>
+</picture>
 
 </div>
 
 ---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 What I'm Interested In
+
+- Modern web application development.
+- Cybersecurity and secure software architecture.
+- Artificial Intelligence and local LLMs.
+- Distributed systems and scalable infrastructure.
+- Real-time communication platforms.
+- Developer tools and automation.
+
+---
+
+<!-- ================= CONTACT ================= -->
 
 ## 🤝 Let's Connect
 
@@ -195,9 +180,19 @@ I'm always open to interesting projects, collaborations, networking and new oppo
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Keillon%20Silva-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/keillon-silva-488547209/)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keillon_sil@hotmail.com)
+
+[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keillon_sil@hotmail.com)
 
 </div>
 
-<!-- FOOTER -->
+---
+
+<div align="center">
+
+**"Great software is built with curiosity, consistency and engineering."**
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=E61E2A&height=120&section=footer"/>
