@@ -1,0 +1,55 @@
+
+name: Update Keillon GitHub Profile
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Statistics
+        uses: h1s97x/gh-readme-card@main
+        with:
+          card: user
+          params: "username=keillon&show_icons=true&include_all_commits=true&hide_border=true&title_color=E61E2A&icon_color=E61E2A"
+          path: profile/stats.svg
+
+      - name: Generate Top Languages
+        uses: h1s97x/gh-readme-card@main
+        with:
+          card: langs
+          params: "username=keillon&layout=compact&langs_count=8&hide_border=true&title_color=E61E2A"
+          path: profile/languages.svg
+
+      - name: Generate Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: keillon
+          outputs: |
+            profile/github-snake.svg?color_snake=E61E2A
+            profile/github-snake-dark.svg?palette=github-dark&color_snake=E61E2A
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile/
+
+          git diff --cached --quiet || \
+            git commit -m "Update GitHub profile statistics"
+
+          git push
